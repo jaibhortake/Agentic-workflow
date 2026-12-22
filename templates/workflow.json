@@ -1,0 +1,23 @@
+{
+  "testCommand": "",
+  "formatCommand": "",
+  "baseBranch": "main",
+  "advance": "auto",
+  "rigor": "standard",
+  "planGate": true,
+  "testing": "tdd",
+  "terse": "full",
+  "questionStyle": "rounds",
+  "useGithubIssues": false,
+  "githubRepo": "",
+  "githubProjectId": "",
+  "reviewers": {
+    "enabled": true
+  },
+  "models": {
+    "plan": "inherit",
+    "build": "inherit",
+    "review": "inherit",
+    "explore": "inherit"
+  }
+}
