@@ -236,6 +236,4 @@ In `.claude/workflow.json`; change them with `/workflow-config`.
 
 ## Credits and license
 
-Built on [sawflow](https://github.com/nikhilw/sawflow) and [superpowers](https://github.com/obra/superpowers); see [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md).
-
 MIT License
